@@ -10,7 +10,7 @@ I transform raw data into meaningful insights, interactive dashboards, and data-
 ---
 ## 👨‍💻 About Me
 
-I'm a Computer Science Engineering graduate, Helping Businesses Make Faster Decisions with Power BI, Tableau, Excel, SQL & Python. Passionate about Data Analytics, Business Intelligence, and solving real-world business problems through data and continuously growing both professionally and personally. This space is where I share my journey through.
+I'm Suraj Chavan, a Computer Science Engineering graduate. Helping Businesses Make Faster Decisions with Power BI, Tableau, Excel, SQL & Python. Passionate about Data Analytics, Business Intelligence, and solving real-world business problems through data and continuously growing both professionally and personally. This space is where I share my journey through.
 Here, you'll find:
 
 - 📊 Data Analysis and Exploratory Data Analysis (EDA)
