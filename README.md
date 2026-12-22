@@ -69,7 +69,7 @@ I enjoy exploring datasets, identifying hidden patterns, analyzing business perf
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Statistics](https://img.shields.io/badge/Statistics-4472C4?style=for-the-badge&logo=googleanalytics&logoColor=white)
 
-### Tools & Platforms
+### 🔗 Coding Platforms & Profiles Links
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/surajrc4/)
 [![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/surajrc4)
