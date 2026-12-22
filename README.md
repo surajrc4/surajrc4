@@ -6,11 +6,11 @@ Thanks for stopping by my GitHub profile! 🚀
 
 I transform raw data into meaningful insights, interactive dashboards, and data-driven business solutions.
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&width=650&lines=Aspiring+Data+Analyst;SQL+%7C+Python+%7C+Power+BI+%7C+Tableau;Business+Intelligence+Enthusiast;Turning+Data+into+Actionable+Insights)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&width=650&lines=Data+Analyst+%7+Business+Analyst;SQL+%7C+Python+%7C+Power+BI+%7C+Tableau;Business+Intelligence+Enthusiast;Turning+Data+into+Actionable+Insights)
 ---
 ## 👨‍💻 About Me
 
-I'm a Computer Science Engineering graduate, passionate about Data Analytics, Business Intelligence, and solving real-world business problems through data and continuously growing both professionally and personally. This space is where I share my journey through.
+I'm a Computer Science Engineering graduate, Helping Businesses Make Faster Decisions with Power BI, Tableau, Excel, SQL & Python. Passionate about Data Analytics, Business Intelligence, and solving real-world business problems through data and continuously growing both professionally and personally. This space is where I share my journey through.
 Here, you'll find:
 
 - 📊 Data Analysis and Exploratory Data Analysis (EDA)
@@ -68,15 +68,15 @@ I enjoy exploring datasets, identifying hidden patterns, analyzing business perf
 
 ### Tools & Platforms
 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white)
-![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/surajrc4/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/surajrc4)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/surajrc4)
 
 ---
 
 ## 🌐 Socials
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/surajrc4)
-[![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/SurajRC4)
+[![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/surajrc4)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/surajrc4)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/surajrc4/)
