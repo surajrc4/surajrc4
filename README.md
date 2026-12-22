@@ -8,21 +8,23 @@ I transform raw data into meaningful insights, interactive dashboards, and data-
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&width=650&lines=Data+Analyst+·+Business+Analyst;SQL+%7C+Python+%7C+Power+BI+%7C+Tableau;Business+Intelligence+Enthusiast;Turning+Data+into+Actionable+Insights)
 ---
-## 👨‍💻 About Me
+### 👋 About Me
 
-I'm Suraj Chavan, a Data Analyst and Computer Science and Engineering graduate passionate about transforming complex data into actionable insights that drive smarter, faster business decisions.
-I specialize in Power BI, Tableau, Excel, SQL, and Python, with a strong interest in Data Analytics, Business Intelligence, and solving real-world business problems through data.
-I'm committed to continuous learning and growing both professionally and personally. This space is where I share my projects, technical skills, and journey in the world of data analytics.
+I'm **Suraj Chavan**, a **Computer Science and Engineering graduate** and a **Data Analyst** passionate about helping businesses make faster, data-driven decisions using **Power BI, Tableau, Excel, SQL, and Python**.
 
-My interests include:
+I'm passionate about **Data Analytics, Business Intelligence**, and solving real-world business problems through data. I'm committed to continuous learning and growing both professionally and personally.
 
--📊 Data Analysis and Exploratory Data Analysis (EDA)
--💻 SQL Querying and Database Management
--🛠️ Interactive Dashboard Development using Power BI, Tableau, and Excel
--📚 Data Cleaning, Transformation, and Validation
--🌱 Business Intelligence and Key Performance Indicator (KPI) Reporting
--✨ Data Visualization and Statistical Analysis
--💡 Exploring Ideas, Experimenting, and Developing Innovative Solutions
+This space is where I share my learning journey, projects, and experiences as I continue developing my expertise in data analytics.
+
+## 🎯 My Interests Include:
+
+- 📊 Data Analysis and Exploratory Data Analysis (EDA)
+- 💻 SQL Querying and Database Management
+- 🛠️ Interactive Dashboard Development using Power BI, Tableau, and Excel
+- 📚 Data Cleaning, Transformation, and Validation
+- 🌱 Business Intelligence and Key Performance Indicator (KPI) Reporting
+- ✨ Data Visualization and Statistical Analysis
+- 💡 Exploring Ideas, Experimenting, and Developing Innovative Solutions
 
 I enjoy exploring datasets, identifying hidden patterns, analyzing business performance, and communicating insights through meaningful visualizations.
 **Let's learn, build, and grow together, one commit at a time.** ✨
