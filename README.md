@@ -10,45 +10,45 @@ I transform raw data into meaningful insights, interactive dashboards, and data-
 ---
 ## 👨‍💻 About Me
 
-I'm Suraj Chavan, a Computer Science Engineering graduate. Helping Businesses Make Faster Decisions with Power BI, Tableau, Excel, SQL & Python. Passionate about Data Analytics, Business Intelligence, and solving real-world business problems through data and continuously growing both professionally and personally. This space is where I share my journey through.
+I'm Suraj Chavan, a Data Analyst and Computer Science and Engineering graduate passionate about transforming complex data into actionable insights that drive smarter, faster business decisions.
+I specialize in Power BI, Tableau, Excel, SQL, and Python, with a strong interest in Data Analytics, Business Intelligence, and solving real-world business problems through data.
+I'm committed to continuous learning and growing both professionally and personally. This space is where I share my projects, technical skills, and journey in the world of data analytics.
+
 My interests include:
 
-- 📊 Data Analysis and Exploratory Data Analysis (EDA)
-- 💻 SQL Querying and Database Management
-- 🛠️ Interactive Dashboard Development using Power BI, Tableau and Excel.
-- 📚 Data Cleaning, Transformation, and Validation
-- ☁️ ETL Pipelines and Data Engineering
-- 🌱 Business Intelligence and KPI Reporting
-- ✨ Data Visualization and Statistical Analysis
-- 💡 Ideas, experiments, and solutions that spark curiosity and innovation
+-📊 Data Analysis and Exploratory Data Analysis (EDA)
+-💻 SQL Querying and Database Management
+-🛠️ Interactive Dashboard Development using Power BI, Tableau, and Excel
+-📚 Data Cleaning, Transformation, and Validation
+-🌱 Business Intelligence and Key Performance Indicator (KPI) Reporting
+-✨ Data Visualization and Statistical Analysis
+-💡 Exploring Ideas, Experimenting, and Developing Innovative Solutions
 
 I enjoy exploring datasets, identifying hidden patterns, analyzing business performance, and communicating insights through meaningful visualizations.
-
-**Let's learn, build, and grow together—one commit at a time.** ✨
+**Let's learn, build, and grow together, one commit at a time.** ✨
 ---
+## 🚀 What I Work On
 
-## 🚀 What I Work On:
-
-📊 **Data Analytics & Visualization**
+### 📊 Data Analytics & Visualization
 - Exploratory Data Analysis (EDA)
 - KPI Monitoring and Performance Analysis
-- Trend and Comparative Analysis
-- Interactive Excel, Tableau & Power BI Dashboards
+- Trend Analysis and Comparative Analysis
+- Interactive Dashboard Development using Excel, Tableau, and Power BI
 
-🗄️ **Database & SQL**
-- Complex SQL Queries
-- Joins, Subqueries, and CTEs
-- Window Functions
+### 🗄️ Database & SQL
+- Advanced SQL Queries
+- Joins, Subqueries, and Common Table Expressions (CTEs)
+- Window Functions and Analytical Queries
 - Stored Procedures and Data Manipulation
 
-🐍 **Python for Data Analytics**
+### 🐍 Python for Data Analytics
 - Data Manipulation using Pandas
-- Numerical Analysis using NumPy
+- Numerical Computing using NumPy
 - Data Cleaning and Preprocessing
-- Exploratory Data Analysis
----
-🍪 You bring the curiosity, I'll bring the code. 💻
+- Exploratory Data Analysis (EDA)
 
+🍪 **You bring the curiosity, I'll bring the code.** 💻
+---
 ## 🛠️ Tech Stack
 
 ### 🔗 Programming & Query Languages
