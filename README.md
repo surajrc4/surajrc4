@@ -69,6 +69,11 @@ I enjoy exploring datasets, identifying hidden patterns, analyzing business perf
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Statistics](https://img.shields.io/badge/Statistics-4472C4?style=for-the-badge&logo=googleanalytics&logoColor=white)
 
+### ⚙️ Methodologies & Concepts
+
+![Agile](https://img.shields.io/badge/Agile-0052CC?style=for-the-badge&logo=agile&logoColor=white)
+![SaaS](https://img.shields.io/badge/SaaS-6C3FC5?style=for-the-badge&logo=icloud&logoColor=white)
+
 ### 🔗 Coding Platforms & Profiles
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/surajrc4/)
