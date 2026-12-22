@@ -27,6 +27,7 @@ This space is where I share my learning journey, projects, and experiences as I 
 - 💡 Exploring Ideas, Experimenting, and Developing Innovative Solutions
 
 I enjoy exploring datasets, identifying hidden patterns, analyzing business performance, and communicating insights through meaningful visualizations.
+
 **Let's learn, build, and grow together, one commit at a time.** ✨
 ---
 ## 🚀 What I Work On
