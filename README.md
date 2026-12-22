@@ -6,7 +6,7 @@ Thanks for stopping by my GitHub profile! 🚀
 
 I transform raw data into meaningful insights, interactive dashboards, and data-driven business solutions.
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&width=650&lines=Aspiring+Data+Analyst;SQL+%7C+Python+%7C+Power+BI;Business+Intelligence+Enthusiast;Turning+Data+into+Actionable+Insights)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&width=650&lines=Aspiring+Data+Analyst;SQL+%7C+Python+%7C+Power+BI+%7C+Tableau;Business+Intelligence+Enthusiast;Turning+Data+into+Actionable+Insights)
 ---
 ## 👨‍💻 About Me
 
