@@ -1,39 +1,79 @@
----
----
-## 🌟 Hey there, 😃 Glad to have you here. . .!!!
+## 🌟 Hey there, 😃 I'm Suraj Chavan 👋
 
 Thanks for stopping by my GitHub profile! 🚀
 
-I'm passionate about learning new technologies, solving real-world problems, and continuously growing both professionally and personally. This space is where I share my journey through.
+### 📊 Data Analyst · Business Analyst · SQL · Python · Power BI · Tableau
+
+I transform raw data into meaningful insights, interactive dashboards, and data-driven business solutions.
+
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&width=650&lines=Aspiring+Data+Analyst;SQL+%7C+Python+%7C+Power+BI;Business+Intelligence+Enthusiast;Turning+Data+into+Actionable+Insights)
+---
+## 👨‍💻 About Me
+
+I'm a Computer Science Engineering graduate, passionate about Data Analytics, Business Intelligence, and solving real-world business problems through data and continuously growing both professionally and personally. This space is where I share my journey through.
 Here, you'll find:
 
-- 🛠️ Projects I'm building, improving, and contributing to
-- 📚 Lessons learned from work, technology, and everyday challenges
-- 🌱 Insights and resources for professionals navigating their career path
+- 📊 Data Analysis and Exploratory Data Analysis (EDA)
+- 💻 SQL Querying and Database Management
+- 🛠️ Interactive Dashboard Development using Power BI, Tableau and Excel.
+- 📚 Data Cleaning, Transformation, and Validation
+- ☁️ ETL Pipelines and Data Engineering
+- 🌱 Business Intelligence and KPI Reporting
+- ✨ Data Visualization and Statistical Analysis
 - 💡 Ideas, experiments, and solutions that spark curiosity and innovation
 
-Whether you're exploring my projects, looking for inspiration, or simply connecting with fellow learners, I'm glad you're here.
+I enjoy exploring datasets, identifying hidden patterns, analyzing business performance, and communicating insights through meaningful visualizations.
 
 **Let's learn, build, and grow together—one commit at a time.** ✨
+---
 
+## 🚀 What I Work On:
+
+📊 **Data Analytics & Visualization**
+- Exploratory Data Analysis (EDA)
+- KPI Monitoring and Performance Analysis
+- Trend and Comparative Analysis
+- Interactive Excel, Tableau & Power BI Dashboards
+
+🗄️ **Database & SQL**
+- Complex SQL Queries
+- Joins, Subqueries, and CTEs
+- Window Functions
+- Stored Procedures and Data Manipulation
+
+🐍 **Python for Data Analytics**
+- Data Manipulation using Pandas
+- Numerical Analysis using NumPy
+- Data Cleaning and Preprocessing
+- Exploratory Data Analysis
+---
 🍪 You bring the curiosity, I'll bring the code. 💻
- 
 
+## 🛠️ Tech Stack
+
+### Programming & Query Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=plastic&logo=r&logoColor=white)
+
+### Data Analytics & Visualization
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=plastic&logo=Tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Statistics](https://img.shields.io/badge/Statistics-4285F4?style=plastic&logo=googleanalytics&logoColor=white)
+
+### Tools & Platforms
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/surajrc4/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=HackerRank&logoColor=white)](https://www.hackerrank.com/profile/surajrc4)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=LeetCode&logoColor=black)](https://leetcode.com/u/surajrc4)
+
+---
 ## 🌐 Socials:
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/surajrc4) 
 [![X](https://img.shields.io/badge/X-000000?logo=x&logoColor=white)](https://x.com/SurajRC4)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/surajrc4) 
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?logo=facebook&logoColor=white)](https://www.facebook.com/surajrc4/)
- 
-
-## 💻 Tech Stack
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=plastic&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=plastic&logo=Tableau&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=plastic&logo=mysql&logoColor=white)
-![Microsoft Excel](https://img.shields.io/badge/Advanced_Excel-217346?style=plastic&logo=microsoftexcel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=plastic&logo=python&logoColor=ffdd54)
-![R](https://img.shields.io/badge/R-276DC3?style=plastic&logo=r&logoColor=white)
-![Statistics](https://img.shields.io/badge/Statistics-4285F4?style=plastic&logo=googleanalytics&logoColor=white)
-
----
 ---
